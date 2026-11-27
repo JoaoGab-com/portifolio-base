@@ -1,23 +1,23 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
+        "corPrimaria": "#FFD200",
+        "corFundo": "#006414",
+        "corCard": "#344E41",
         "corTexto": "#f8fafc"
     },
     "perfil": {
         "nome": "João Gabriel",
-        "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "cargo": "Estudante de Tecnologia | Desenvolvedor | Jogador de Volêi",
+        "resumo": "Sou de Salvador da Bahia, mas moro atualmente em Aracaju, Sergipe, sou apaixonado em jogar volêi, jogos digitais como Roblox e Brawl Stars.",
+        "foto": "https://s2-marieclaire.glbimg.com/2_4zUawKhhFjLbWq8JhEnpxhwhY=/0x0:720x480/924x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_51f0194726ca4cae994c33379977582d/internal_photos/bs/2024/E/B/M5scRnTxe5GxCOSj4qCA/marinaflosskelljustgbi.jpg",
         "links": [
             {
-                "rotulo": "GitHub",
-                "url": "https://github.com"
+                "rotulo": "Instagram",
+                "url": "https://www.instagram.com/joaoo.gba?utm_source=qr&fqnt=MTJ4YTk0NDFhNG5yeg=="
             },
             {
-                "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "rotulo": "GitHub",
+                "url": "https://github.com/JoaoGab-com"
             }
         ]
     },
@@ -26,17 +26,17 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Tenho 18 anos e estou terminando agora o curso de Senai de Desenvolvimento de Sistemas, quero ingressar em uma faculdade de Ciência da Computação e aprimorar mais meus conhecimentos, mas de segunda opção tenho Engenharia Mecânica, que vai me levar a altos cargos no futuro. Além disso, gosto bastante de jogar volêi e jogo com bastante recorrência"
         },
         {
             "id": "habilidades",
             "titulo": "Habilidades",
             "tipo": "lista",
             "itens": [
-                "HTML & CSS",
-                "JavaScript",
-                "Git & GitHub",
-                "Lógica de Programação"
+                "Inteligente",
+                "Responsável",
+                "Habilidoso",
+                "Criativo"
             ]
         },
         {
